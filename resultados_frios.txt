@@ -1,0 +1,6 @@
+    213 Radial Velocity
+    129 Transit
+      8 Imaging
+      4 Microlensing
+      4 Eclipse Timing Variations
+      3 Pulsar Timing
