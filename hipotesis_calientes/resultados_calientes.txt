@@ -1,0 +1,7 @@
+     38 Transit
+     22 Imaging
+     14 Microlensing
+      3 Radial Velocity
+      3 Orbital Brightness Modulation
+      1 Transit Timing Variations
+      1 Pulsar Timing
